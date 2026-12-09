@@ -1,28 +1,29 @@
-//Para std::cout e std::cin
+//For std::cout and std::cin
 #include <iostream>
 
-//Pede para digitar 3 valores e depois colar eles na tela.
+//Asks to digit3 values and copy it on the screen
 int main()
 {
-    //Mostra o texto no terinal.
-    std::cout << "Digite 3 números: ";
+    //Shows thetext below on screen
+    std::cout << "Enter 3 numbers: ";
 
-    //Cria e atribue valor a "x".
+    //Create the variable "x".
     int x {};
     std::cin >> x;
 
-    //Cria e atribue valor a "y".
+    //Criete the variable "y".
     int y {};
     std::cin >> y;
 
-    //Cria e atribue valor a "z".
+    //Create the variable "z'.
     int z {};
     std::cin >> z;
 
+    //For formating
     std::cout << "\n";
 
-    //Mostra os valores digitados
-    std::cout << "Você digitou " << x << ", " << y << " e " << z << ".\n";
+    //Show the chosen values.
+    std::cout << "You have entered " << x << ", " << y << " and " << z << ".\n";
 
     return 0;
 }

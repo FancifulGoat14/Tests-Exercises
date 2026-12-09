@@ -19,7 +19,8 @@ int main()
 
     //Prints the double of the number.
     std::cout << "Double that number is: "
-    << num * 2 << '\n';
+    << num * 2 << '\n' << "Triple is: "
+    << num * 3 << '\n';
 
     return 0;
 

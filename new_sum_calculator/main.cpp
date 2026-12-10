@@ -17,7 +17,7 @@ void newLine ()
     std::cout << '\n';
 }
 
-//Execute the sum of two integers.
+//Execute the sum of two integers entered.
 int main ()
 {
     int x {getValueFromUser()};

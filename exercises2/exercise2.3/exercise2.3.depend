@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1798572876 source:/home/matheus/Documentos/Projetos/C++/Projetos2/exercise2.3/io.cpp
+	<iostream>
+
+1798573019 source:/home/matheus/Documentos/Projetos/C++/Projetos2/exercise2.3/main.cpp
+	"io.h"
+
+1798572876 /home/matheus/Documentos/Projetos/C++/Projetos2/exercise2.3/io.h
+
